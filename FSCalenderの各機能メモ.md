@@ -76,3 +76,55 @@ Subtitleってなんや。
 年月の文字の透明度を変更できる。
 数値の範囲は”０〜１”で、デフォルトは０.１。
 
+### Title Default Color
+その月の日にちの文字の色を変更できる。
+
+### Title Selection Color
+選択した日にちの文字の色を変更できる。
+
+### Title Today Color
+その日にちの文字の色を変更できる。
+
+### Title Placeholder Color
+前後の月の日にちの文字の色を変更できる。
+
+### Title Weekend Color
+土日の日にちの文字の色を変更できる。
+
+### SubTitle Default Color
+### SubTitle Selection Color
+### SubTitle Today Color
+### SubTitle Placeholder Color
+### SubTitle Weekend Color
+この５つ、SubTitleが何者かわからんからわからん
+
+### Selection Color
+選択した日にちの円の色が変更できる。
+
+### Today Color
+その日の円の色が変更できる。
+
+### Today Selection Color
+わからん
+
+### Border Default Color
+各日にちの円の縁の色が変更できる。
+
+### Border Selection Color
+選択した日にちの円の縁の色が変更できる。
+
+### Border Radius
+各日にちの円の形を変更できる。
+数値の範囲は０〜１で、デフォルトは１。
+
+### Use Very Short Weekday Symbols
+曜日がそれぞれ頭文字のみを表示するか、最初の３文字を表示するかを設定できる。
+
+### Fake Subtitles
+わかr((
+
+### Fake Event Dots
+わk((
+
+### Faked Selected Day
+Storyboard上の選択された日にちが変わる。
